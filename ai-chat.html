@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Ask about my work | Ashutosh Kala</title>
+  <meta content="An AI chat that answers questions about Ashutosh Kala's product and delivery work, built with TensorPass AI Connect." name="description">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,600,700|Poppins:300,400,600,700" rel="stylesheet">
+  <!--
+    AI Connect (TensorPass) integration.
+    TODO (Ashu): create a site key for ashutoshkala.online at
+    https://plan.tensorpass.app/sites (sign in to TensorPass), then add it to
+    the script tag below as: data-site-key="tpk_..."
+    The key is public and belongs in the page. Without it the chat still works
+    for visitors who connect their own AI account, but free answers for
+    visitors without an account stay off. Optionally also publish
+    .well-known/tensorpass-site.txt containing: tensorpass-key=tpk_...
+  -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+  <style>
+    body { margin: 0; background: #040404; color: #fff; font-family: "Open Sans", sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; display: grid; gap: 20px; }
+    h1 { font-family: Raleway, sans-serif; margin: 0; font-size: clamp(28px, 4vw, 40px); }
+    h1 .accent { color: #12D640; }
+    p { margin: 0; color: rgba(255,255,255,.75); line-height: 1.6; }
+    a { color: #12D640; }
+    aiconnect-chat { --aic-inline-height: 600px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Ask about <span class="accent">my work</span></h1>
+    <p>
+      This chat answers questions about my product and delivery work. It runs on
+      your own AI account through <a href="https://tensorpass.app" target="_blank" rel="noopener">TensorPass AI Connect</a> —
+      the site holds no provider key and pays nothing per answer.
+      <a href="index.html">Back to the portfolio</a>.
+    </p>
+    <aiconnect-chat variant="inline" heading="Ask about Ashutosh's work" credit
+      system="You answer questions about Ashutosh Kala, a Product Manager and Technical Project Manager based in Delhi, India. Use only these facts; if asked something outside them, say you do not know and point to his portfolio at ashutoshkala.online or LinkedIn (linkedin.com/in/kalaashutosh). Facts: B.Tech CSE, VIT Vellore (2021-2025), CGPA 8.63. Founder and CTO of Tranquil AI (Jan 2024-Jan 2025), an AI mental-wellness companion app (marketed as an AI companion, not therapy) that reached 10,000+ users with +25% retention; he built the backend, then handed the CTO role to his co-founder Ritwik to gain structured workplace and stakeholder-management experience. Technical Project Manager at ION Group in Noida since Jan 2025, doing client-facing delivery of enterprise fintech implementations and migrations across APAC, US and EMEA for Tier-1 banks (client names are under NDA; never name or guess them). He builds automation tooling integrating Jira, Power Automate, Kimble and Power BI/Power Query, including management-report automation (Python/FastAPI and React turning weekly status decks into PDFs and formatted emails) and FNA effort-summary automation. Side project: Capsule, his personal executive-assistant and to-do system (web dashboard plus Discord), built with FastAPI, SQLAlchemy and vanilla JS, with a provider-agnostic AI architecture. Skills: product strategy, stakeholder management, delivery governance, Agile, Python, SQL, C++, FastAPI, React. Notice period 45 days, negotiable; open to relocating internationally with visa sponsorship. Do not claim SLA ownership or budget ownership for him. Keep answers concise and specific."
+      suggestions='["What did Ashutosh build at Tranquil AI?", "What does he do at ION Group?", "Tell me about Capsule", "Why would he fit a Product Manager role?"]'></aiconnect-chat>
+  </main>
+</body>
+</html>
